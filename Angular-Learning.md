@@ -1,4 +1,4 @@
-[Modules](https://github.com/Bhaveshn47/Angular_Training/wiki/Introduction-to-modules)# Architecture overview
+# Architecture overview
 Angular is a platform and framework for building client applications in HTML and TypeScript. Angular is written in TypeScript. It implements core and optional functionality as a set of TypeScript libraries that you import into your apps.
 
 The basic building blocks of an Angular application are NgModules, which provide a compilation context for components. 
@@ -16,7 +16,7 @@ The metadata for a service class provides the information Angular needs to make 
 
 An app's components typically define many views, arranged hierarchically. Angular provides the Router service to help you define navigation paths among views. The router provides sophisticated in-browser navigational capabilities.
 
-### Modules
+### [Modules](https://github.com/Bhaveshn47/Angular_Training/wiki/Introduction-to-modules)
 
 Angular NgModules differ from and complement JavaScript (ES2015) modules. An NgModule declares a compilation context for a set of components that is dedicated to an application domain, a workflow, or a closely related set of capabilities. An NgModule can associate its components with related code, such as services, to form functional units.
 Every Angular app has a root module, conventionally named AppModule, which provides the bootstrap mechanism that launches the application. An app typically contains many functional modules.
