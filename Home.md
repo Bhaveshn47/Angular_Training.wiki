@@ -7,23 +7,25 @@ Components use services, which provide specific functionality not directly relat
 Both components and services are simply classes, with decorators that mark their type and provide metadata that tells Angular how to use them.
 The metadata for a component class associates it with a template that defines a view. A template combines ordinary HTML with Angular directives and binding markup that allow Angular to modify the HTML before rendering it for display.
 
-Modules
+### Modules
 
 Angular NgModules differ from and complement JavaScript (ES2015) modules. An NgModule declares a compilation context for a set of components that is dedicated to an application domain, a workflow, or a closely related set of capabilities. An NgModule can associate its components with related code, such as services, to form functional units.
 Every Angular app has a root module, conventionally named AppModule, which provides the bootstrap mechanism that launches the application. An app typically contains many functional modules.
 Like JavaScript modules, NgModules can import functionality from other NgModules, and allow their own functionality to be exported and used by other NgModules. For example, to use the router service in your app, you import the Router NgModule.
 Organizing your code into distinct functional modules helps in managing development of complex applications, and in designing for reusability. In addition, this technique lets you take advantage of lazy-loading—that is, loading modules on demand—to minimize the amount of code that needs to be loaded at startup
 
-Components
+### Components
+
 Every Angular application has at least one component, the root component that connects a component hierarchy with the page document object model (DOM). Each component defines a class that contains application data and logic, and is associated with an HTML template that defines a view to be displayed in a target environment.
 The @Component() decorator identifies the class immediately below it as a component, and provides the template and related component-specific metadata.
 
-Services and dependency injection
+### Services and dependency injection
 
 For data or logic that isn't associated with a specific view, and that you want to share across components, you create a service class. A service class definition is immediately preceded by the @Injectable() decorator. The decorator provides the metadata that allows your service to be injected into client components as a dependency.
 Dependency injection (DI) lets you keep your component classes lean and efficient. They don't fetch data from the server, validate user input, or log directly to the console; they delegate such tasks to services.
 
-Routing
+### Routing
+
 The Angular Router NgModule provides a service that lets you define a navigation path among the different application states and view hierarchies in your app. It is modeled on the familiar browser navigation conventions:
 - Enter a URL in the address bar and the browser navigates to a corresponding page.
 - Click links on the page and the browser navigates to a new page.
@@ -34,24 +36,13 @@ If the router determines that the current application state requires particular 
 The router interprets a link URL according to your app's view navigation rules and data state. You can navigate to new views when the user clicks a button or selects from a drop box, or in response to some other stimulus from any source. The router logs activity in the browser's history, so the back and forward buttons work as well.
 To define navigation rules, you associate navigation paths with your components. A path uses a URL-like syntax that integrates your program data, in much the same way that template syntax integrates your views with your program data. You can then apply program logic to choose which views to show or to hide, in response to user input and your own access rules.
 
-To publish and create build for live
+### To publish and create build for live
 
 ng build --prod --aot  : on terminal
 
 
-To run angular application
+### To run angular application
 
 ng serve OR npm start : on terminal
-
-
-Also while creating build for live server check below pages for code changes:
-
-1) Home.component.ts
-Where in getUserFullName()  method there is Jquery Table initialisation
-So change the image src as per the domain where the application will hosted
-
-2) payment-history.component.ts
-Do the same above changes for payment-history.component.ts file in the code
-
 
 All the above I explained important things what Learn related to Angular.
